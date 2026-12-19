@@ -24,8 +24,9 @@ SIZE = 480
 CROPS = {
     "blog-mocarabe-asic": ("images/mocarabe/tt-gds-render.jpg", (1140, 170, 1440, 470)),
     "blog-mocarabe-fpga": ("images/mocarabe/u280-floorplan.jpg", (10, 210, 550, 750)),
-    # Last frame of images/flopshop/live-run.mp4, cropped to the waveform.
-    "blog-flopshop": ("images/flopshop/live-run-end.png", (152, 545, 287, 680)),
+    # The waveform panel on flopshop.io in dark mode, captured at 3x so the
+    # crop needs no upscaling.
+    "blog-flopshop": ("images/flopshop/waveform-dark.png", (456, 195, 861, 600)),
 }
 
 # The ABC post has no figures, so draw the assert from lpkCut.c:200 instead.
