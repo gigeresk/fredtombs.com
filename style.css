@@ -190,6 +190,7 @@ nav a:not(:last-of-type) {
    showing when no section is targeted (#home is the default, not a :target). */
 body:not(:has(section:target)) nav.tabs a[href="/"],
 body:not(:has(section:target)) nav.tabs a[href="index.html"], /* opened from disk: see local-links.js */
+body:has(#blog:target) nav.tabs a[href="#blog"],
 body:has(#books:target) nav.tabs a[href="#books"],
 body:has(#friends:target) nav.tabs a[href="#friends"] {
   pointer-events: none;
