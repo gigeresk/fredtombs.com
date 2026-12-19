@@ -2,7 +2,7 @@
 date: December 2026
 image: images/thumbs/blog-flopshop.png
 ---
-# Proper infrastructure for RTL interviews
+# Zero-setup RTL interviews
 Software interviews are easy to set up. Big companies pay for CoderPad, and free tools like sharepad.io (a favorite of mine) let you open a pad and send a link in seconds.
 
 RTL interviews don't have that. When my 2 p.m. RTL interview comes up, I want a collaborative SystemVerilog environment open immediately, and I want my candidate to do nothing but click a link and join my session.
