@@ -7,11 +7,11 @@ Software interviews are easy to set up. Big companies pay for CoderPad, and free
 
 RTL interviews don't have that. When my 2 p.m. RTL interview comes up, I want a collaborative SystemVerilog environment open immediately, and I want my candidate to do nothing but click a link and join my session.
 
-EDA Playground comes close, and it has taught a lot of engineers (myself included), but the interviewer has to log in. Waht I want is the sharepad.io of SystemVerilog.
+EDA Playground comes close, and it has taught a lot of engineers (myself included), but the interviewer has to log in. What I want is the sharepad.io of SystemVerilog.
 
 So I built **[flopshop.io](https://flopshop.io)** which is now available, completely free (forever).
 
-<!-- TODO screenshot or GIF: two cursors editing, Run, waveform appears -->
+![An interviewer and a candidate editing the same design in a live session, then running it and viewing the waveform](images/flopshop/live-run.mp4 "An interviewer and a candidate in one Live Link session: the candidate fixes the counter, and one click on Run shows the waveform.")
 
 - **Live Link:** you and your candidate edit the same code in real time.
 - **Simulate in the browser:** lint with slang, run, and view waveforms.
