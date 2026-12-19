@@ -48,6 +48,7 @@ VIDEO_EXTENSIONS = (".mp4", ".webm")
 POSTS = [
     "blog-mocarabe-fpga.md",
     "blog-mocarabe-asic.md",
+    "blog-flopshop.md",
 ]
 
 TEMPLATE = """\
