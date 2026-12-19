@@ -24,9 +24,6 @@ SIZE = 480
 CROPS = {
     "blog-mocarabe-asic": ("images/mocarabe/tt-gds-render.jpg", (1140, 170, 1440, 470)),
     "blog-mocarabe-fpga": ("images/mocarabe/u280-floorplan.jpg", (10, 210, 550, 750)),
-    # The waveform panel on flopshop.io in dark mode, captured at 3x so the
-    # crop needs no upscaling.
-    "blog-flopshop": ("images/flopshop/waveform-dark.png", (456, 195, 861, 600)),
 }
 
 # The ABC post has no figures, so draw the assert from lpkCut.c:200 instead.
@@ -55,11 +52,23 @@ def assert_card():
     image.save(OUT / "blog-bugfix.png", optimize=True)
 
 
+def flopshop_card():
+    # flopshop.io's waveform viewer in dark mode, ASCII radix, showing a
+    # module that steps through "FLOPSHOP" one letter per clock. Captured at
+    # 3x in a narrow window; centred on the viewer's background to square it.
+    strip = Image.open(ROOT / "images/flopshop/waveform-flopshop.png").convert("RGB")
+    side = strip.width
+    image = Image.new("RGB", (side, side), (30, 30, 30))
+    image.paste(strip, (0, (side - strip.height) // 2))
+    image.resize((SIZE, SIZE), Image.LANCZOS).save(OUT / "blog-flopshop.jpg", quality=85, optimize=True)
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     for name, (source, box) in CROPS.items():
         crop(name, source, box)
     assert_card()
+    flopshop_card()
 
 
 if __name__ == "__main__":
