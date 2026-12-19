@@ -24,6 +24,8 @@ SIZE = 480
 CROPS = {
     "blog-mocarabe-asic": ("images/mocarabe/tt-gds-render.jpg", (1140, 170, 1440, 470)),
     "blog-mocarabe-fpga": ("images/mocarabe/u280-floorplan.jpg", (10, 210, 550, 750)),
+    # Last frame of images/flopshop/live-run.mp4, cropped to the waveform.
+    "blog-flopshop": ("images/flopshop/live-run-end.png", (152, 545, 287, 680)),
 }
 
 # The ABC post has no figures, so draw the assert from lpkCut.c:200 instead.
@@ -52,23 +54,11 @@ def assert_card():
     image.save(OUT / "blog-bugfix.png", optimize=True)
 
 
-def flop_card():
-    image = Image.new("RGB", (SIZE, SIZE), BG)
-    draw = ImageDraw.Draw(image)
-    font = ImageFont.truetype(MONO, 44)
-    x = 34
-    draw.text((x, 112), "always_ff", font=font, fill=FN)
-    draw.text((x, 192), "@(posedge clk)", font=font, fill=INK)
-    draw.text((x + 50, 272), "q <= d;", font=font, fill=INK)
-    image.save(OUT / "blog-flopshop.png", optimize=True)
-
-
 def main():
     OUT.mkdir(exist_ok=True)
     for name, (source, box) in CROPS.items():
         crop(name, source, box)
     assert_card()
-    flop_card()
 
 
 if __name__ == "__main__":

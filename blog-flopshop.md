@@ -1,6 +1,6 @@
 ---
 date: December 2026
-image: images/thumbs/blog-flopshop.png
+image: images/thumbs/blog-flopshop.jpg
 ---
 # Zero-setup RTL interviews
 Software interviews are easy to set up. Big companies pay for CoderPad, and free tools like sharepad.io (a favorite of mine) let you open a pad and send a link in seconds.
