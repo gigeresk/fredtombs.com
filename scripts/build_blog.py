@@ -48,6 +48,7 @@ VIDEO_EXTENSIONS = (".mp4", ".webm")
 POSTS = [
     "blog-mocarabe-fpga.md",
     "blog-mocarabe-asic.md",
+    "blog-flopshop.md",
 ]
 
 TEMPLATE = """\
@@ -78,7 +79,8 @@ TEMPLATE = """\
          <h1>Fred Tombs</h1>
          <nav>
             <a href="/">Home</a>
-            <a href="/#books">Book Recommendations</a>
+            <a href="/#blog">Blog</a>
+            <a href="/#books">Books</a>
             <a href="/#friends">Friends</a>
          </nav>
       </header>

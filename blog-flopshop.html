@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <title>Zero-setup RTL interviews — Fred Tombs</title>
+      <meta name="description" content="Software interviews are easy to set up. Big companies pay for CoderPad, and free tools like sharepad.io (a favorite of mine) let you open a pad and send a...">
+      <meta property="og:title" content="Zero-setup RTL interviews">
+      <meta property="og:description" content="Software interviews are easy to set up. Big companies pay for CoderPad, and free tools like sharepad.io (a favorite of mine) let you open a pad and send a...">
+      <meta property="og:image" content="https://fredtombs.com/images/thumbs/blog-flopshop.jpg">
+      <meta name="twitter:card" content="summary">
+      <meta name="color-scheme" content="light dark">
+      <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+      <meta name="theme-color" content="#161514" media="(prefers-color-scheme: dark)">
+      <link rel="icon" type="image/svg+xml" href="favicon.svg">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap">
+      <link rel="stylesheet" href="style.css">
+      <script src="zoom.js" defer></script>
+      <script src="local-links.js"></script>
+   </head>
+   <body>
+      <!-- Generated from blog-flopshop.md by scripts/build_blog.py. Edit the markdown, not this file. -->
+      <header>
+         <h1>Fred Tombs</h1>
+         <nav>
+            <a href="/">Home</a>
+            <a href="/#blog">Blog</a>
+            <a href="/#books">Books</a>
+            <a href="/#friends">Friends</a>
+         </nav>
+      </header>
+      <main>
+         <section id="home">
+            <h2>Zero-setup RTL interviews</h2>
+            <p><em>December 2026</em></p>
+<p>Software interviews are easy to set up. Big companies pay for CoderPad, and free tools like sharepad.io (a favorite of mine) let you open a pad and send a link in seconds.</p>
+<p>RTL interviews don't have that. When my 2 p.m. RTL interview comes up, I want a collaborative SystemVerilog environment open immediately, and I want my candidate to do nothing but click a link and join my session.</p>
+<p>EDA Playground comes close, and it has taught a lot of engineers (myself included), but the interviewer has to log in. What I want is the sharepad.io of SystemVerilog.</p>
+<p>So I built <strong><a href="https://flopshop.io">flopshop.io</a></strong> which is now available, completely free (forever).</p>
+<figure>
+<video src="images/flopshop/live-run.mp4" aria-label="An interviewer and a candidate editing the same design in a live session, then running it and viewing the waveform" autoplay loop muted playsinline controls preload="metadata"></video>
+<figcaption>An interviewer and a candidate in one Live Link session: the candidate fixes the counter, and one click on Run shows the waveform.</figcaption>
+</figure>
+<ul>
+<li><strong>Live Link:</strong> you and your candidate edit the same code in real time.</li>
+<li><strong>Simulate in the browser:</strong> lint with slang, run, and view waveforms.</li>
+<li><strong>Save the result:</strong> a Short Link (stored on the server) or a Full Link (the code lives in the URL itself).</li>
+</ul>
+<p><strong>To use it in an interview:</strong> open flopshop.io, click Share → Live Link, and send it to your candidate. When you're done, save a Short or Full Link to keep the code.</p>
+<p>You can also use this as a general SV playground if you're learning (or teaching)!</p>
+<p>It's early, so feedback is very welcome at fredtombs[at]gmail[dot]com.</p>
+
+         </section>
+      </main>
+   </body>
+</html>
